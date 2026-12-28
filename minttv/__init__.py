@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-only
 """MintTV - a keyboard-driven live TV player for Linux Mint, Windows and macOS."""
 
 from pathlib import Path

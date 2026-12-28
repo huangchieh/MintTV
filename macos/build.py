@@ -224,6 +224,7 @@ def sources(contents):
     for file in ("dependencies.json", "notices.txt"):
         shutil.copyfile(HERE / file, resources / "licenses" / file)
     shutil.copyfile(ROOT / "LICENSE", resources / "licenses/MintTV.txt")
+    shutil.copyfile(ROOT / "NOTICE", resources / "licenses/MintTV-NOTICE.txt")
     for license_name in ("LGPL-2.1", "LGPL-3", "GPL-3", "Apache-2.0"):
         source = Path("/usr/share/common-licenses") / license_name
         shutil.copyfile(source, resources / "licenses" / (license_name + ".txt"))

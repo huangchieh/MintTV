@@ -118,6 +118,7 @@ def stage(work, version):
     (root / "usr/bin").mkdir()
     (root / "usr/bin/minttv").symlink_to("../lib/minttv/run.sh")
     copy(ROOT / "LICENSE", docs / "copyright")
+    copy(ROOT / "NOTICE", docs / "NOTICE")
     copy(DEBIAN / "README.zh_CN", docs / "README.zh_CN")
     size = subprocess.check_output(["du", "-sk", root / "usr"], text=True).split()[0]
     (root / "DEBIAN").mkdir()

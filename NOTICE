@@ -1,0 +1,26 @@
+MintTV
+Copyright (C) 2026 huangchieh and the MintTV contributors
+SPDX-License-Identifier: GPL-3.0-only
+
+MintTV is free software. You can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free
+Software Foundation, version 3 only.
+
+This grant covers the original MintTV software in this repository. It
+also covers the original MintTV code in v0.1.8, both in the source at
+commit c5e6910e9249e9d8f028c135824d9d24550336b2 and in the Windows,
+Linux and macOS packages published for that release. For this code,
+the grant supersedes the earlier license-pending notices in the tag,
+documentation and packages.
+
+Third-party components retain their respective licenses. This grant
+does not confer rights to television programming, streams or third-party
+branding.
+
+MintTV is distributed in the hope that it will be useful, but WITHOUT
+ANY WARRANTY, without even the implied warranty of MERCHANTABILITY or
+FITNESS FOR A PARTICULAR PURPOSE. See the accompanying GNU General
+Public License for details.
+
+Project sources and build scripts: https://github.com/huangchieh/MintTV
+GNU GPL version 3: https://www.gnu.org/licenses/gpl-3.0.html

@@ -23,6 +23,9 @@ settings.json 中的 channel_info_timeout_ms 单独控制台名提示，默认 1
 运行 minttv --enable-autostart 可为当前用户启用登录自启动。
 删除 ~/.config/autostart/minttv.desktop 可取消自启动。
 
-项目的许可状态见同目录的 copyright。随包的 Python 组件信息见各自的
-METADATA 和许可文件。Qt 及其 Python 绑定使用独立动态库。
+MintTV 自有代码采用 GNU GPL 第 3 版（GPL-3.0-only）。
+本目录下的 NOTICE 说明授权范围，copyright 包含协议全文。
+源码和打包脚本见 https://github.com/huangchieh/MintTV
+随包的 Python 组件信息见各自的 METADATA 和许可文件。
+Qt 及其 Python 绑定使用独立动态库。
 系统通用许可文本位于 /usr/share/common-licenses/。

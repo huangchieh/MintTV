@@ -2,7 +2,8 @@
 
 Version 0.1.8 includes the macOS overlay fix. All three packages use the version in `pyproject.toml`.
 Targets include Linux Mint 22.x Cinnamon and Windows x64. The Apple silicon build targets macOS 15+. See [Mac verification](docs/macos.md) for test coverage.
-License: **to be determined** (new project; no license has been granted yet).
+MintTV's own code is licensed under [GNU GPL version 3 only](LICENSE) (`GPL-3.0-only`).
+The [grant](NOTICE) also covers the original MintTV code in the v0.1.8 source and packages.
 
 ## Phase status
 
@@ -192,7 +193,18 @@ and MainWindow key forwarding/fullscreen geometry. Qt tests use the `offscreen` 
 - Real remote control (G20S PRO BT) is out of scope for 0.1.7. Keyboard mapping is the base
   for adding raw key mappings later.
 - No EPG, recording, local media, favorites or network radio yet (roadmap only).
-- License is pending owner decision.
+
+## Licensing releases
+
+Keep the [license text](LICENSE) and [grant](NOTICE) together in source archives and installers.
+For each binary release, identify the exact source revision and provide the complete
+corresponding source, including required build and installation scripts, in accordance
+with section 6 of the GPL. Keep each bundled component's notices and provide
+its source and build instructions wherever its license requires them.
+
+The original v0.1.8 tag and installers predate the grant. Their hashes remain
+unchanged. The [release notes](https://github.com/huangchieh/MintTV/releases/tag/v0.1.8)
+link to the grant that supersedes the pending notices for MintTV's own code.
 
 ## Next steps
 

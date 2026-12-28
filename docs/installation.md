@@ -233,4 +233,6 @@ bash run.sh --check-env
 
 ## 8. 许可证
 
-本项目尚未指定许可证（待定），见项目根目录 `LICENSE`。
+MintTV 自有代码采用 [GNU GPL 第 3 版](../LICENSE)（`GPL-3.0-only`）。[授权声明](../NOTICE)也适用于 v0.1.8 原始安装包内的 MintTV 代码。该包中早期的许可待定说明已由这份声明取代。
+
+从当前源码打包后，可在 `/usr/share/doc/minttv/` 中查看 `NOTICE` 和 `copyright`。第三方组件适用各自的许可条件。

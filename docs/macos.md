@@ -65,6 +65,12 @@ tv=/Applications/MintTV.app/Contents/MacOS/MintTV
 - 脚本校验 Mach-O 架构、最低系统版本、动态库依赖、签名数据与资源清单。生成压缩的 HFS+ 磁盘映像后，独立解码并比对整个分区，再逐文件比对解出的应用和符号链接。
 - 如需保留构建过程中的应用，可用 `./build-macos.sh --offline --stage build/macos/review/MintTV.app`，目标目录须尚未创建。可用 `.venv/bin/python macos/verify.py build/macos/review/MintTV.app` 复核。
 
+## 许可证
+
+MintTV 自有代码采用 [GNU GPL 第 3 版](../LICENSE)（`GPL-3.0-only`）。[授权声明](../NOTICE)也适用于 v0.1.8 原始磁盘映像内的 MintTV 代码，取代其中的许可待定说明。
+
+从当前源码打包后，可在 `MintTV.app/Contents/Resources/licenses/` 中查看 `MintTV-NOTICE.txt` 和 `MintTV.txt`。第三方组件的声明和来源见 [Mac 组件说明](../macos/notices.txt)和[依赖清单](../macos/dependencies.json)。
+
 ## 本次验证范围
 
 2026-12-28 在 Linux 构建机上验证 0.1.8。下表将本次检查和沿用的 0.1.7 播放测试分开列出。

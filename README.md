@@ -245,7 +245,7 @@ bash run.sh
 
 ```text
 MintTV/
-  README.md / DEVELOPMENT.md / LICENSE
+  README.md / DEVELOPMENT.md / LICENSE / NOTICE
   pyproject.toml / requirements.txt
   install.sh / run.sh / main.py
   build-deb.sh / build-windows.sh / build-macos.sh
@@ -266,6 +266,12 @@ MintTV/
 
 ---
 
-## 6. 许可证
+## 6. 许可证与商业使用
 
-项目尚未选定许可证，详见 [LICENSE](LICENSE)。请勿擅自再分发。
+MintTV 自有代码采用 [GNU GPL 第 3 版](LICENSE)（`GPL-3.0-only`，仅第 3 版）。[授权声明](NOTICE)同样覆盖 [v0.1.8](https://github.com/huangchieh/MintTV/releases/tag/v0.1.8) 的源码及三个平台安装包中的 MintTV 自有代码，取代该版本原有的许可待定说明。
+
+- **允许商用和收费。** 任何人都可以按协议销售软件、提供安装、定制和技术支持。接收者仍有权按协议修改和再分发。
+- **分发时保留开源权利。** 对外分发基于 MintTV 的修改版时，须保留相关声明、注明改动和日期，并按同一协议授权整个受覆盖的作品。分发二进制时，须按协议第 6 条向接收者提供或安排其获取完整的对应源码，包括所需的构建脚本。仅在内部使用的修改无需公开。
+- **软件与节目授权分开。** 第三方组件各自适用原许可证。MintTV 的软件授权不授予电视节目、直播信号或第三方品牌的使用权。
+
+完整条款见 [LICENSE](LICENSE)。各平台的依赖和构建说明见 [Linux](docs/installation.md)、[Windows](docs/windows.md) 和 [macOS](docs/macos.md) 指南。

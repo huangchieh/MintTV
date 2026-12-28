@@ -134,4 +134,8 @@ xvfb-run -a -s '-screen 0 1600x1000x24 -nolisten tcp' \
 
 Wine 测试目录补入了 ICU 库，并移除了该虚拟屏幕的色彩配置，安装包不包含这些调整。测试视频使用软件解码和静音输出。实际 Windows 电脑上的 WebView2 播放、显卡加速、声卡输出及网络条件仍需真机确认。
 
-本项目许可证尚未确定。安装包内的 `licenses` 目录记录第三方组件及来源。对外分发前请确认项目授权和所有第三方分发条件。
+## 许可证
+
+MintTV 自有代码采用 [GNU GPL 第 3 版](../LICENSE)（`GPL-3.0-only`）。[授权声明](../NOTICE)也适用于 v0.1.8 原始安装包内的 MintTV 代码，取代其中的许可待定说明。
+
+从当前源码打包后，应用的 `licenses` 目录会包含 `MintTV-NOTICE.txt` 和 `MintTV.txt`。第三方组件的声明和来源见 [Windows 组件说明](../windows/notices.txt)和[依赖清单](../windows/dependencies.json)。

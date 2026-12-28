@@ -157,6 +157,7 @@ def runtime(files, app, work):
     for name in ("GPL-2", "GPL-3", "LGPL-2.1", "LGPL-3"):
         shutil.copyfile(Path("/usr/share/common-licenses") / name, notes / (name + ".txt"))
     shutil.copyfile(ROOT / "LICENSE", notes / "MintTV.txt")
+    shutil.copyfile(ROOT / "NOTICE", notes / "MintTV-NOTICE.txt")
     shutil.copyfile(HERE / "notices.txt", notes / "README.txt")
     shutil.copyfile(HERE / "dependencies.json", notes / "dependencies.json")
     (app / "README.txt").write_text((HERE / "README.txt").read_text(encoding="utf-8"),

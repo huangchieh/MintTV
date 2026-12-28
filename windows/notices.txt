@@ -1,7 +1,9 @@
 MintTV for Windows x64
 
-MintTV application sources are installed in the minttv directory. The owner
-has not chosen a public redistribution license. See MintTV.txt.
+MintTV application sources are installed in the minttv directory.
+The original MintTV code is licensed under GNU GPL version 3 only
+(GPL-3.0-only). See MintTV-NOTICE.txt for the grant and MintTV.txt
+for the full license.
 
 For the application sources and build scripts, see the matching release tag at
 https://github.com/huangchieh/MintTV
@@ -22,7 +24,7 @@ See the wheel metadata, notices and applicable LGPL v3 and GPL v3 texts.
 The dynamically linked libraries can be replaced with compatible builds.
 Microsoft Visual C++ runtime components accompany the Windows wheels.
 
-python-mpv 1.0.8 by Jan Götte and contributors. See its wheel licenses.
+python-mpv 1.0.8. See the copyright notice in mpv.py and the wheel licenses.
 https://github.com/jaseg/python-mpv
 libmpv for Windows, built by shinchiro, release 20261210, x86_64 generic.
 https://github.com/shinchiro/mpv-winbuild-cmake/releases/tag/20261210

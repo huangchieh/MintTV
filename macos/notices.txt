@@ -1,5 +1,10 @@
 MintTV for Apple silicon
 
+The original MintTV code is licensed under GNU GPL version 3 only
+(GPL-3.0-only). See MintTV-NOTICE.txt for the grant and MintTV.txt
+for the full license. Sources and build scripts are available at
+https://github.com/huangchieh/MintTV
+
 The app runs its own CPython interpreter. It uses PySide6, Shiboken, Qt and
 Qt Multimedia's dynamically linked FFmpeg libraries for direct channels.
 PyObjC integrates the system WebKit player. It also includes psutil, certifi
