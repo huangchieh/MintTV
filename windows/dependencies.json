@@ -1,0 +1,85 @@
+{
+  "nsis": {
+    "name": "nsis_3.09-4ubuntu1_amd64.deb",
+    "url": "https://mirror.fi.ossplanet.net/ubuntu/pool/universe/n/nsis/nsis_3.09-4ubuntu1_amd64.deb",
+    "sha256": "9e061bef1a8b611aeb2ea76d9a3bd7722b960ca1a9dff8e38d2ab51e5a8f5e5b",
+    "tool": true
+  },
+  "nsis-common": {
+    "name": "nsis-common_3.09-4ubuntu1_all.deb",
+    "url": "https://mirror.fi.ossplanet.net/ubuntu/pool/universe/n/nsis/nsis-common_3.09-4ubuntu1_all.deb",
+    "sha256": "49471b9debdee4751ebb4caf6b705cc4c678eebfaecefbe56362258893f85859",
+    "tool": true
+  },
+  "binutils-mingw-w64-x86-64": {
+    "name": "binutils-mingw-w64-x86-64_2.41.90.20240122-1ubuntu1+11.4_amd64.deb",
+    "url": "https://mirror.fi.ossplanet.net/ubuntu/pool/universe/b/binutils-mingw-w64/binutils-mingw-w64-x86-64_2.41.90.20240122-1ubuntu1+11.4_amd64.deb",
+    "sha256": "28bfabbf64a68813a56360bca056072af9ff71ef4090a4b8a8a085afcda3e4dd",
+    "tool": true
+  },
+  "mingw-w64-common": {
+    "name": "mingw-w64-common_11.0.1-3build1_all.deb",
+    "url": "https://mirror.fi.ossplanet.net/ubuntu/pool/universe/m/mingw-w64/mingw-w64-common_11.0.1-3build1_all.deb",
+    "sha256": "4a42fd30fbc3838c58c929d8a4882682fc12408bb7a0e6cafa913c0f0a57c187",
+    "tool": true
+  },
+  "mingw-w64-x86-64-dev": {
+    "name": "mingw-w64-x86-64-dev_11.0.1-3build1_all.deb",
+    "url": "https://mirror.fi.ossplanet.net/ubuntu/pool/universe/m/mingw-w64/mingw-w64-x86-64-dev_11.0.1-3build1_all.deb",
+    "sha256": "018480a62907fcca19c6bf2975ae01f5c92c23dee8c3cf7a8355c10bf7d42c6f",
+    "tool": true
+  },
+  "gcc-mingw-w64-x86-64-posix-runtime": {
+    "name": "gcc-mingw-w64-x86-64-posix-runtime_13.2.0-6ubuntu1+26.1_amd64.deb",
+    "url": "https://mirror.fi.ossplanet.net/ubuntu/pool/universe/g/gcc-mingw-w64/gcc-mingw-w64-x86-64-posix-runtime_13.2.0-6ubuntu1+26.1_amd64.deb",
+    "sha256": "aca6b438e0b55b11cedcf1170a1ee26e7979e34192e34f6e6389e560908a5bfc",
+    "tool": true
+  },
+  "gcc-mingw-w64-x86-64-posix": {
+    "name": "gcc-mingw-w64-x86-64-posix_13.2.0-6ubuntu1+26.1_amd64.deb",
+    "url": "https://mirror.fi.ossplanet.net/ubuntu/pool/universe/g/gcc-mingw-w64/gcc-mingw-w64-x86-64-posix_13.2.0-6ubuntu1+26.1_amd64.deb",
+    "sha256": "0855fa1d4a618550faac3a3e4352aa3226833b28184ad3c3b496a68a22c4eda2",
+    "tool": true
+  },
+  "g++-mingw-w64-x86-64-posix": {
+    "name": "g++-mingw-w64-x86-64-posix_13.2.0-6ubuntu1+26.1_amd64.deb",
+    "url": "https://mirror.fi.ossplanet.net/ubuntu/pool/universe/g/gcc-mingw-w64/g++-mingw-w64-x86-64-posix_13.2.0-6ubuntu1+26.1_amd64.deb",
+    "sha256": "52c3613f386e462ae71105d1a0b2a48d866ccb048ad253acff629c5a2291252d",
+    "tool": true
+  },
+  "mpv-dev": {
+    "name": "mpv-dev-x86_64-20261210-git-afd386480c.7z",
+    "url": "https://github.com/shinchiro/mpv-winbuild-cmake/releases/download/20261210/mpv-dev-x86_64-20261210-git-afd386480c.7z",
+    "sha256": "9f7cb0c52e4e1297aa5ab2e33fe59273b81646a8d93b9361042d8d4c875d3af5"
+  },
+  "webview2": {
+    "name": "webview2.nupkg",
+    "url": "https://api.nuget.org/v3-flatcontainer/microsoft.web.webview2/1.0.4443.33/microsoft.web.webview2.1.0.4443.33.nupkg",
+    "sha256": "a570cb0767db31c525040c4f889aa32cedbd71ff92d5fc2e0e98b85f9530d44b"
+  },
+  "python-win": {
+    "name": "python-win.zip",
+    "url": "https://www.python.org/ftp/python/3.14.11/python-3.14.11-embed-amd64.zip",
+    "sha256": "52b9775fe08eb7344068fb2ea161482cd78fdccbbe921603271cd60aaaec5964"
+  },
+  "pyside6": {
+    "name": "pyside6_essentials-6.12.1-cp310-abi3-win_amd64.whl",
+    "url": "https://files.pythonhosted.org/packages/6f/f0/8db372b4730d9a847edd7c1007f23a468e5ee529a322a2e7d26fc788186f/pyside6_essentials-6.12.1-cp310-abi3-win_amd64.whl",
+    "sha256": "b5b31abbf2d5c64e8b756d81b198744ef62b0a3c47f0e33ca87523fdd369a9ea"
+  },
+  "python_mpv": {
+    "name": "python_mpv-1.0.8-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/22/f3/4c632eaacebfc62ab9414586137aecf6c0ea2a1e99708cf5a4c0dec13ae0/python_mpv-1.0.8-py3-none-any.whl",
+    "sha256": "b5296403e990fb7348df4ca2211937a030f524bf638657bda7e45a00bc2df0cd"
+  },
+  "shiboken6": {
+    "name": "shiboken6-6.12.1-cp310-abi3-win_amd64.whl",
+    "url": "https://files.pythonhosted.org/packages/d7/6e/afda9ab9c5a148af65ac154815b1a857407e35c3b9a629bf08bceb308ff2/shiboken6-6.12.1-cp310-abi3-win_amd64.whl",
+    "sha256": "2f1946526681a6b18c5cb9bc3dd40c30d1eb1e074d5ae092ab05ecdd9b50b8ff"
+  },
+  "bootstrapper": {
+    "name": "MicrosoftEdgeWebview2Setup.exe",
+    "url": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/63f5c9e2-3ccf-47c3-88cc-36a62477a1c5/MicrosoftEdgeWebview2Setup.exe",
+    "sha256": "63e5bf691a7ef836950a28ab98dca63a0572bdadabe15a69588e61cf7f1812a1"
+  }
+}

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>MintTV</title>
+  <desc>橘色小电视，薄荷叶天线与白色播放键</desc>
+  <defs>
+    <linearGradient id="orange" x1="0" y1="0" x2=".87" y2="1">
+      <stop stop-color="#FFD644"/>
+      <stop offset=".55" stop-color="#FF6C19"/>
+      <stop offset="1" stop-color="#FB275A"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2=".37" y2="1">
+      <stop stop-color="#123650"/>
+      <stop offset="1" stop-color="#06172B"/>
+    </linearGradient>
+    <linearGradient id="lime" x1="0" y1="0" x2=".7" y2="1">
+      <stop stop-color="#DDFF54"/>
+      <stop offset="1" stop-color="#8CF342"/>
+    </linearGradient>
+    <linearGradient id="mint" x1=".9" y1="0" x2=".45" y2="1">
+      <stop stop-color="#66FF9D"/>
+      <stop offset="1" stop-color="#09DAA8"/>
+    </linearGradient>
+  </defs>
+  <g id="television">
+    <path fill="#06172C" d="M96 42 Q121 51 151 41 Q148 54 166 55 V58 H79 V55 Q99 54 96 42Z"/>
+    <path fill="url(#lime)" d="M116 48 C83 53 62 42 53 18 Q50 10 60 10 C91 9 108 19 116 48Z"/>
+    <path fill="url(#mint)" d="M127 48 C135 13 163 3 196 5 Q204 5 201 13 C192 43 166 55 127 48Z"/>
+    <path fill="#00CE86" opacity=".52" d="M116 48 C83 53 62 42 53 18 L54 13 Q79 34 116 48Z"/>
+    <path fill="#00A99F" opacity=".50" d="M127 48 Q171 30 201 7 L201 13 C192 43 166 55 127 48Z"/>
+    <g stroke="#06172C" stroke-width="6" stroke-linejoin="round">
+      <path fill="none" d="M116 48 C83 53 62 42 53 18 Q50 10 60 10 C91 9 108 19 116 48Z M127 48 C135 13 163 3 196 5 Q204 5 201 13 C192 43 166 55 127 48Z"/>
+      <path fill="#F94735" d="M53 209 H87 L69 244 C65 251 59 252 51 249 C44 246 42 242 44 235 Z M203 209 H169 L187 244 C191 251 197 252 205 249 C212 246 214 242 212 235 Z"/>
+      <path fill="url(#orange)" d="M128 57 C194 57 218 57 233 72 C247 86 248 107 248 141 C248 180 246 201 233 214 C220 227 193 228 128 228 C63 228 36 227 23 214 C10 201 8 180 8 141 C8 107 9 86 23 72 C38 57 62 57 128 57Z"/>
+    </g>
+    <path fill="url(#screen)" d="M128 81 C184 81 206 81 216 91 C223 98 224 118 224 142 C224 167 223 187 215 195 C206 204 184 204 128 204 C72 204 50 204 41 195 C33 187 32 167 32 142 C32 118 33 98 40 91 C50 81 72 81 128 81Z"/>
+    <path fill="#19607D" opacity=".22" d="M128 81 C184 81 206 81 216 91 C138 91 78 107 32 154 C32 115 33 98 40 91 C50 81 72 81 128 81Z"/>
+    <path fill="#FFFFFF" d="M98 113 Q98 97 113 105 L171 136 Q183 143 171 150 L113 181 Q98 189 98 173Z"/>
+  </g>
+</svg>

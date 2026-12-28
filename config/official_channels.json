@@ -1,0 +1,21 @@
+{
+  "channels": {
+    "1": "https://tv.cctv.com/live/cctv1/",
+    "2": "https://tv.cctv.com/live/cctv2/",
+    "3": "https://tv.cctv.com/live/cctv3/",
+    "4": "https://tv.cctv.com/live/cctv4/",
+    "5": "https://tv.cctv.com/live/cctv5/",
+    "6": "https://tv.cctv.com/live/cctv6/",
+    "7": "https://tv.cctv.com/live/cctv7/",
+    "8": "https://tv.cctv.com/live/cctv8/",
+    "9": "https://tv.cctv.com/live/cctvjilu/",
+    "10": "https://tv.cctv.com/live/cctv10/",
+    "11": "https://tv.cctv.com/live/cctv11/",
+    "12": "https://tv.cctv.com/live/cctv12/",
+    "13": "https://tv.cctv.com/live/cctv13/",
+    "14": "https://tv.cctv.com/live/cctvchild/",
+    "15": "https://tv.cctv.com/live/cctv15/",
+    "16": "https://tv.cctv.com/live/cctv16/",
+    "17": "https://tv.cctv.com/live/cctv17/"
+  }
+}

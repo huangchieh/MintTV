@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=MintTV
+Name[zh_CN]=MintTV 电视
+Comment=Watch live television using the keyboard
+Comment[zh_CN]=用键盘操作的全屏电视直播播放器
+Exec=minttv
+Icon=minttv
+Terminal=false
+Categories=AudioVideo;Video;Player;TV;
+StartupWMClass=MintTV

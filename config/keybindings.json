@@ -1,0 +1,18 @@
+{
+  "keybindings_version": 2,
+  "Up": "channel_previous",
+  "Down": "channel_next",
+  "PageUp": "channel_previous",
+  "PageDown": "channel_next",
+  "Right": "volume_up",
+  "Left": "volume_down",
+  "Return": "confirm",
+  "Enter": "confirm",
+  "Backspace": "last_channel",
+  "M": "mute",
+  "Space": "pause",
+  "I": "show_info",
+  "R": "reload",
+  "Escape": "escape",
+  "Ctrl+Q": "quit"
+}

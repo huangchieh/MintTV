@@ -1,0 +1,21 @@
+{
+  "fullscreen": true,
+  "default_channel": 1,
+  "last_channel": 1,
+  "volume": 50,
+  "muted": false,
+  "volume_step": 1,
+  "remember_channel": true,
+  "remember_volume": true,
+  "hardware_decoding": "auto-safe",
+  "osd_timeout_ms": 3000,
+  "channel_info_timeout_ms": 15000,
+  "volume_osd_timeout_ms": 2000,
+  "channel_menu_timeout_ms": 10000,
+  "numeric_input_timeout_ms": 1500,
+  "load_timeout_ms": 10000,
+  "reconnect_attempts": 3,
+  "retry_delays_ms": [2000, 5000, 10000],
+  "language": "zh_CN",
+  "settings_version": 3
+}

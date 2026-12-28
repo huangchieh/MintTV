@@ -1,0 +1,43 @@
+MintTV for Windows x64
+
+MintTV application sources are installed in the minttv directory. The owner
+has not chosen a public redistribution license. See MintTV.txt.
+
+For the application sources and build scripts, see the matching release tag at
+https://github.com/huangchieh/MintTV
+
+This build uses dynamically linked third-party components. Their
+licenses, copyright notices and applicable terms remain in effect.
+The exact input packages, SHA-256 checksums and origins are listed in
+dependencies.json. Build tools marked "tool" are used only on Linux.
+
+CPython 3.14.11 embeddable package from https://www.python.org/
+See the adjacent application directory LICENSE.txt for Python and its components.
+Source https://www.python.org/ftp/python/3.14.11/
+
+PySide6 Essentials, Qt and Shiboken 6.12.1 by The Qt Company and contributors.
+https://www.qt.io/  https://code.qt.io/cgit/pyside/pyside-setup.git/
+https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/
+See the wheel metadata, notices and applicable LGPL v3 and GPL v3 texts.
+The dynamically linked libraries can be replaced with compatible builds.
+Microsoft Visual C++ runtime components accompany the Windows wheels.
+
+python-mpv 1.0.8 by Jan Götte and contributors. See its wheel licenses.
+https://github.com/jaseg/python-mpv
+libmpv for Windows, built by shinchiro, release 20261210, x86_64 generic.
+https://github.com/shinchiro/mpv-winbuild-cmake/releases/tag/20261210
+https://github.com/mpv-player/mpv/tree/afd386480c
+mpv and its linked components include GPL and LGPL software.
+See https://github.com/mpv-player/mpv/blob/master/Copyright and the license texts.
+
+Microsoft Edge WebView2 SDK. See WebView2-LICENSE.txt and WebView2-NOTICE.txt.
+https://developer.microsoft.com/microsoft-edge/webview2/
+The Microsoft Evergreen runtime has its own license and independent updater.
+The bootstrapper is only used during setup when needed and accepted.
+
+MinGW-w64 and GCC runtime libraries
+https://www.mingw-w64.org/  https://gcc.gnu.org/onlinedocs/libstdc++/manual/license.html
+NSIS installer runtime https://nsis.sourceforge.io/License
+
+Before redistributing, review all applicable program, broadcaster and component
+terms and the obligations to provide corresponding sources and build materials.

@@ -1,0 +1,19 @@
+Package: minttv
+Version: {version}
+Architecture: amd64
+Section: video
+Priority: optional
+Maintainer: MintTV <minttv@localhost>
+Installed-Size: {size}
+Depends: python3 (>= 3.12), python3-xlib (>= 0.33), python3-gi, gir1.2-atspi-2.0,
+ mpv, libmpv2, firefox, xvfb, xfwm4, dbus-daemon, at-spi2-core, pulseaudio-utils,
+ fonts-noto-cjk, fontconfig, ca-certificates, libc6 (>= 2.34), libstdc++6,
+ libgcc-s1, libglib2.0-0t64, libdbus-1-3, libfontconfig1, libfreetype6, zlib1g,
+ libzstd1, libegl1, libgl1, libx11-6, libx11-xcb1, libxkbcommon0, libxkbcommon-x11-0,
+ libxcb1, libxcb-cursor0, libxcb-glx0, libxcb-icccm4, libxcb-image0, libxcb-keysyms1,
+ libxcb-randr0, libxcb-render-util0, libxcb-render0, libxcb-shape0, libxcb-shm0,
+ libxcb-sync1, libxcb-util1, libxcb-xfixes0, libxcb-xkb1
+Description: Keyboard-controlled live TV player for Linux Mint
+ Watch live channels in a fullscreen interface with numeric selection,
+ neighbouring channel preloading and per-user settings.
+ The embedded official TV players require an X11 desktop session.

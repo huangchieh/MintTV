@@ -1,0 +1,24 @@
+MintTV for Apple silicon
+
+The app runs its own CPython interpreter. It uses PySide6, Shiboken, Qt and
+Qt Multimedia's dynamically linked FFmpeg libraries for direct channels.
+PyObjC integrates the system WebKit player. It also includes psutil, certifi
+and the SSL and compression libraries supplied with the Python.org build.
+No Apple operating system framework or broadcaster media is included.
+
+The original Python license, available package metadata and third-party
+license files are included in this directory. Pinned versions, checksums
+and the original download locations are in dependencies.json. The Qt and
+FFmpeg libraries can be replaced in the app bundle and re-signed locally.
+
+Source locations
+https://www.python.org/downloads/source/
+https://download.qt.io/archive/qt/
+https://code.qt.io/cgit/pyside/pyside-setup.git/
+https://ffmpeg.org/download.html
+https://github.com/ronaldoussoren/pyobjc
+https://github.com/giampaolo/psutil
+https://github.com/certifi/python-certifi
+
+The disk-image builder and ad-hoc signing tool are build dependencies.
+They are not shipped in the app.
